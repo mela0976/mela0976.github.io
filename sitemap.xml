@@ -36,6 +36,28 @@
   <url>
     <loc>https://mela0976.github.io/decision-city-play/slides.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/decision-city-play/slides.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/decision-city-play/slides-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/decision-city-play/slides-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/decision-city-play/slides.html"/>
     <image:image><image:loc>https://mela0976.github.io/decision-city-play/assets/img/og-slides.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mela0976.github.io/decision-city-play/slides-en.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/decision-city-play/slides.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/decision-city-play/slides-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/decision-city-play/slides-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/decision-city-play/slides.html"/>
+    <image:image><image:loc>https://mela0976.github.io/decision-city-play/assets/img/og-slides-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mela0976.github.io/decision-city-play/slides-ja.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mela0976.github.io/decision-city-play/slides.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mela0976.github.io/decision-city-play/slides-en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mela0976.github.io/decision-city-play/slides-ja.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mela0976.github.io/decision-city-play/slides.html"/>
+    <image:image><image:loc>https://mela0976.github.io/decision-city-play/assets/img/og-slides-ja.jpg</image:loc></image:image>
   </url>
 </urlset>
