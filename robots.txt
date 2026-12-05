@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mela0976.github.io/ai-trainer-profile/sitemap.xml
+Sitemap: https://mela0976.github.io/sitemap.xml
